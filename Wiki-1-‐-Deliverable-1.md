@@ -256,7 +256,10 @@ Demonstration of the top 12 functional requirements.
 
   
 
-GitHub Repository: https://github.com/sdeossag/NutriFlow 
+GitHub Repository: https://github.com/sdeossag/NutriFlow.
+
 Weekly Meetings: Track progress and resolve project challenges. 
-Retrospectives: Identify best practices and areas for improvement. 
+
+Retrospectives: Identify best practices and areas for improvement.
+ 
 Documentation: Maintain structured reports and updates in the GitHub Wiki. 
