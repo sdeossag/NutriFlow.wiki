@@ -127,45 +127,45 @@ Grocery optimization: Comparing local supermarket prices for best deals.
 ### 3.2 Functional Requirements 
 
 
-FR01: The web app SHALL SUPPORT user authentication, including sign-up functionality. 
+* FR01: The web app COULD SUPPORT user authentication, including sign-up functionality.
 
-FR02: WHILE registering, the platform SHALL PROVIDE the user WITH THE ABILITY TO record personal dietary preferences, allergies, and fitness goals. 
+* FR02: WHILE registering, the platform MUST PROVIDE the user with the ability to record personal dietary preferences, allergies, and fitness goals.
 
-FR03: The system SHALL ALLOW users TO INPUT their grocery budget constraints AND provide recommendations accordingly. 
+* FR03: The system COULD ALLOW users to input their grocery budget constraints and provide recommendations accordingly.
 
-FR04: The system SHALL AUTOMATICALLY GENERATE meal plans based on user-input dietary goals AND constraints. 
+* FR04: The system MUST AUTOMATICALLY GENERATE meal plans based on user-input dietary goals and constraints.
 
-FR05: Users SHALL BE ABLE TO MODIFY meal plans dynamically in response TO changing preferences OR ingredient availability. 
+* FR05: Users SHOULD BE ABLE TO MODIFY meal plans dynamically in response to changing preferences or ingredient availability.
 
-FR06: The system SHALL TRACK nutritional intake AND progress over time. 
+* FR06: The system COULD TRACK nutritional intake and progress over time.
 
-FR07: Grocery lists SHALL BE GENERATED AND updated based on the selected meal plans. 
+* FR07: Grocery lists MUST BE GENERATED and updated based on the selected meal plans.
 
-FR08: The system SHALL INTEGRATE WITH external fitness tracking applications TO adjust dietary recommendations based on activity levels. 
+* FR08: The system WON´T INTEGRATE WITH external fitness tracking applications to adjust dietary recommendations based on activity levels.
 
-FR09: AI-DRIVEN meal suggestions SHALL BE PROVIDED based on user preferences AND historical data. 
+* FR09: AI-DRIVEN meal suggestions SHOULD BE PROVIDED based on user preferences and historical data.
 
-FR10: The system SHALL SUPPORT barcode scanning functionality TO ADD grocery items TO the user’s pantry inventory. 
+* FR10: The system WON'T SUPPORT barcode scanning functionality to add grocery items to the user’s pantry inventory.
 
-FR11: The web app SHALL ALLOW users TO FILTER meal plans based on dietary restrictions such as vegan, keto, AND gluten-free options. 
+* FR11: The web app MUST ALLOW users TO FILTER meal plans based on dietary restrictions such as vegan, keto, and gluten-free options.
 
-FR12: Users SHALL RECEIVE personalized shopping recommendations TO optimize grocery costs. 
+* FR12: Users SHOULD RECEIVE personalized shopping recommendations to optimize grocery costs.
 
-FR13: The system SHALL GENERATE WEEKLY AND MONTHLY nutritional reports for users TO monitor their progress. 
+* FR13: The system COULD GENERATE WEEKLY AND MONTHLY nutritional reports for users to monitor their progress.
 
-FR14: The web app SHALL PROVIDE real-time notifications regarding grocery deals AND personalized meal recommendations. 
+* FR14: The web app WON'T SUPPORT an offline mode for meal plan viewing.
 
-FR15: The system SHALL ENABLE users TO SHARE their meal plans WITH family members OR dietitians. 
+* FR15: The system SHOULD ENABLE users to share their meal plans with family members or dietitians.
 
-FR16: Users SHALL BE ABLE TO rate and review meal plans for future refinement. 
+* FR16: Users WON´T BE ABLE TO rate and review meal plans for future refinement.
 
-FR17: The system SHALL PROVIDE an interactive chat support feature for dietary and grocery planning assistance. 
+* FR17: The system SHOULD PROVIDE an interactive chat support feature for dietary and grocery planning assistance.
 
-FR18: The web app SHALL SUPPORT an offline mode for meal plan viewing. 
+* FR18:  The web app WON'T PROVIDE real-time notifications regarding grocery deals and personalized meal recommendations.
 
-FR19: The system SHALL ALERT users about expiring groceries to minimize food waste. 
+* FR19: The system COULD provide recommendations about how to maintain a healthy life-style.
 
-FR20: A feedback mechanism SHALL BE IMPLEMENTED allowing users TO PROVIDE reviews on meal plans AND grocery shopping efficiency.  
+* FR20: A feedback mechanism COULD BE IMPLEMENTED allowing users to provide reviews on meal plans and grocery shopping efficiency.  
 
 
 ### 3.3 Usability Requirements 
