@@ -131,7 +131,7 @@ Grocery optimization: Comparing local supermarket prices for best deals.
 
 * FR02: WHILE registering, the platform MUST PROVIDE the user with the ability to record personal dietary preferences, allergies, and fitness goals.
 
-* FR03: The system COULD ALLOW users to input their grocery budget constraints and provide recommendations accordingly.
+* FR03: The system COULD ALLOW users TO INPUT their grocery budget constraints.
 
 * FR04: The system MUST AUTOMATICALLY GENERATE meal plans based on user-input dietary goals and constraints.
 
