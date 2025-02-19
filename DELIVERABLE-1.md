@@ -235,22 +235,8 @@ Multi-factor authentication SHALL be implemented for user security.
 ### 4. Video 
 
   
+Link video: https://youtu.be/B5HRwurAGZ0
 
-A project video will be produced and uploaded to YouTube, presenting: 
-
-  
-
-Project name and team introduction. 
-
-  
-
-Problem statement and solution overview. 
-
-  
-
-Demonstration of the top 12 functional requirements. 
-
-  
 
 ### 5. Project Management 
 
