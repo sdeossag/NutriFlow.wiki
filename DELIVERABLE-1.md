@@ -124,7 +124,8 @@ Grocery optimization: Comparing local supermarket prices for best deals.
 
   
 
-3.2 Functional Requirements
+### 3.2 Functional Requirements
+
 •	FR01: The web app COULD SUPPORT user authentication, including sign-up functionality.
 
 •	FR02: WHILE registering, the platform MUST PROVIDE the user with the ability to record personal dietary preferences, allergies, and fitness goals.
