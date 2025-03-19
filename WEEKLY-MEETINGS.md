@@ -13,5 +13,5 @@ https://eafit-my.sharepoint.com/:w:/g/personal/sdeossag_eafit_edu_co/EdAKiVLIfeR
 WEEK 5:
 https://eafit-my.sharepoint.com/:w:/g/personal/sdeossag_eafit_edu_co/EYqYoevEDhZBkaaJVks5GTYBLayv2a2MZ10APGIxk8yeLw?e=tlwskD
 
-WEEK 6:
+WEEK 6: https://eafit-my.sharepoint.com/:w:/g/personal/sdeossag_eafit_edu_co/EcUAm1jDVfZOuQoPsPc1ZIkBqUHS8BL54g0-Ff1IFxAqIA?e=ChCiPT
 
