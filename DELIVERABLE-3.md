@@ -38,4 +38,4 @@ https://github.com/sdeossag/NutriFlow/wiki/WEEKLY-MEETINGS
 
 
 **7. Complete deliverable**
-https://eafit-my.sharepoint.com/:w:/g/personal/wahenaol_eafit_edu_co/EUi6prSxtpFLu-3g1T3nQLEBmNY9HP9KaFdUkVGGuTJyAw?e=iqhcXr
+- https://eafit-my.sharepoint.com/:w:/g/personal/wahenaol_eafit_edu_co/EUi6prSxtpFLu-3g1T3nQLEBmNY9HP9KaFdUkVGGuTJyAw?e=iqhcXr
