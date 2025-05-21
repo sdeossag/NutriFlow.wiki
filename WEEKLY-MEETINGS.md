@@ -31,6 +31,18 @@ https://eafit-my.sharepoint.com/:w:/g/personal/wahenaol_eafit_edu_co/EWvg7Tn6kFB
 WEEK 11: 
 https://eafit-my.sharepoint.com/:w:/g/personal/wahenaol_eafit_edu_co/Ea10sLlojEJNpXSYUlNWXyQBSskPBj0lol3DgTEHQx_1sQ?e=eFpdFf
 
+WEEK 12:
+https://eafit-my.sharepoint.com/:w:/g/personal/wahenaol_eafit_edu_co/EYBQSiV4QLtEkJTIdLtPeykBtwAsBww6blBT-q_Km7YeMA?e=UrcXBX
+
+WEEK 13:
+https://eafit-my.sharepoint.com/:w:/g/personal/wahenaol_eafit_edu_co/EZ0VtjRNTSlKluDwVPduW0IBnLSrbDBQLuBOhOIIBEobBg?e=in4vlY
+
+WEEK 14:
+https://eafit-my.sharepoint.com/:w:/g/personal/wahenaol_eafit_edu_co/ET6n-l2hCbNKrFejg0bnxYYBbA9qVN1TYwuvWItk_8x01w?e=fSC1u7
+
+WEEK 15:
+https://eafit-my.sharepoint.com/:w:/g/personal/wahenaol_eafit_edu_co/ET6n-l2hCbNKrFejg0bnxYYBbA9qVN1TYwuvWItk_8x01w?e=fSC1u7
+
 RETROSPECTIVE 1: 
 https://eafit-my.sharepoint.com/:w:/g/personal/wahenaol_eafit_edu_co/Efx_kQSeF7dBnqx0s-QBUmsB8cjc2V6kaMkTPoC4_5vkig?e=rpRNw4
 
