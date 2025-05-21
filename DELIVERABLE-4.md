@@ -6,7 +6,7 @@
 
 2.1. Deployment View:
 
-- https://lucid.app/lucidchart/74dc00a1-d185-4132-b235-5b8031bc2c34/edit?viewport_loc=-2954%2C-550%2C7707%2C3021%2C0_0&invitationId=inv_71c7cd72-0f1b-4c20-ab5b-2cb15cf96993
+- https://lucid.app/lucidchart/86ab8498-4e1e-4e8f-8b86-357766121aeb/edit?viewport_loc=-854%2C-243%2C3996%2C1800%2C0_0&invitationId=inv_6d79c69d-c587-4434-bbe2-8b31a1342efc
 
 
 2.2. Implementation View :
