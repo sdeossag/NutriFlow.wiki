@@ -30,7 +30,8 @@
 **6. Project Management:**
 
 6.1. Backlog:
-https://github.com/users/sdeossag/projects/2
+
+- https://github.com/users/sdeossag/projects/2
 
 6.2. Weekly Meetings:
 
